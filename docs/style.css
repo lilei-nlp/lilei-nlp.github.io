@@ -9,12 +9,12 @@
   --color-border:      #e5e5e5;
   --color-text:        #222;
   --color-text-secondary: #555;
-  --color-text-muted:  #999;
-  --color-accent:      #267CB9;
-  --color-accent-hover:#1a5a8a;
-  --color-gold:        #B8860B;
+  --color-text-muted:  #6b6b6b;
+  --color-accent:      #3B50BD;
+  --color-accent-hover:#2C3A96;
+  --color-gold:        #8F6600;
   --color-red:         #C0392B;
-  --color-link-code:   #1D8A4D;
+  --color-on-accent:   #ffffff;
   --color-card-bg:     #f4f4f4;
   --color-card-border: transparent;
   --color-card-hover-border: var(--color-accent);
@@ -32,12 +32,12 @@
     --color-border:      #2a2b35;
     --color-text:        #e0e0e0;
     --color-text-secondary: #aaa;
-    --color-text-muted:  #777;
-    --color-accent:      #5a9fd4;
-    --color-accent-hover:#7db8e0;
+    --color-text-muted:  #9a9a9a;
+    --color-accent:      #93A6F5;
+    --color-accent-hover:#B5C4FB;
     --color-gold:        #D4AF37;
     --color-red:         #E06060;
-    --color-link-code:   #3DA76D;
+    --color-on-accent:   #13141a;
     --color-card-bg:     #1c1d26;
     --color-card-border: #2a2b35;
     --color-card-hover-border: var(--color-accent);
@@ -53,12 +53,12 @@ html.dark {
   --color-border:      #2a2b35;
   --color-text:        #e0e0e0;
   --color-text-secondary: #aaa;
-  --color-text-muted:  #777;
-  --color-accent:      #5a9fd4;
-  --color-accent-hover:#7db8e0;
+  --color-text-muted:  #9a9a9a;
+  --color-accent:      #93A6F5;
+  --color-accent-hover:#B5C4FB;
   --color-gold:        #D4AF37;
   --color-red:         #E06060;
-  --color-link-code:   #3DA76D;
+  --color-on-accent:   #13141a;
   --color-card-bg:     #1c1d26;
   --color-card-border: #2a2b35;
   --color-card-hover-border: var(--color-accent);
@@ -73,15 +73,15 @@ html.light {
   --color-border:      #e5e5e5;
   --color-text:        #222;
   --color-text-secondary: #555;
-  --color-text-muted:  #999;
-  --color-accent:      #267CB9;
-  --color-accent-hover:#1a5a8a;
-  --color-gold:        #B8860B;
+  --color-text-muted:  #6b6b6b;
+  --color-accent:      #3B50BD;
+  --color-accent-hover:#2C3A96;
+  --color-gold:        #8F6600;
   --color-red:         #C0392B;
-  --color-link-code:   #1D8A4D;
+  --color-on-accent:   #ffffff;
   --color-card-bg:     #f4f4f4;
   --color-card-border: transparent;
-  --color-card-hover-border: #267CB9;
+  --color-card-hover-border: var(--color-accent);
   --shadow-sm:         0 1px 3px rgba(0,0,0,0.06);
   --shadow-md:         0 2px 8px rgba(0,0,0,0.08);
 }
@@ -164,7 +164,7 @@ body {
 
 ::selection {
   background: var(--color-accent);
-  color: #fff;
+  color: var(--color-on-accent);
 }
 
 /* ---- Typography ---- */
@@ -237,22 +237,22 @@ a.adv:hover {
 }
 
 a.code {
-  color: var(--color-link-code);
-  font-size: 12px;
-  font-weight: 600;
+  color: var(--color-text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
   display: inline-block;
-  background: var(--color-surface);
+  background: transparent;
   border: 1px solid var(--color-border);
-  border-radius: 3px;
-  padding: 1px 7px;
-  margin-right: 2px;
+  border-radius: 4px;
+  padding: 2px 9px;
+  margin-right: 4px;
   text-decoration: none;
   transition: background var(--transition), border-color var(--transition), color var(--transition);
 }
 a.code:hover {
-  color: #fff;
-  background: var(--color-link-code);
-  border-color: var(--color-link-code);
+  color: var(--color-on-accent);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
   text-decoration: none;
 }
 
@@ -379,16 +379,6 @@ ul.news li .date {
   font-family: "SF Mono", "Menlo", "Consolas", monospace;
   margin-right: 6px;
   font-weight: 500;
-}
-
-.highlight-gold {
-  color: var(--color-gold);
-  font-weight: 700;
-}
-
-.highlight-red {
-  color: var(--color-red);
-  font-weight: 700;
 }
 
 /* ---- Education & Experience ---- */
