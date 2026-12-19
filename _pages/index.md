@@ -14,6 +14,7 @@ I'm always happy to discuss potential collaborations—feel free to reach out!
 
 
 ## News
+* [2026/12] Two papers ([CodeMidas](https://arxiv.org/abs/2609.22068) and [Analog Design Bench](https://arxiv.org/abs/2609.33356)) accepted by ICLR 2027!
 * [2026/09] [Claw-Eval](https://arxiv.org/abs/2604.06132) accepted by NeurIPS 2026 ED Track!
 * [2026/08] Two papers accepted by EMNLP 2026!
 * [2026/07] One paper ([AnalogRetriever](https://yihan-wa.github.io/AnalogRetriever/)) accepted at ICCAD 2026!
