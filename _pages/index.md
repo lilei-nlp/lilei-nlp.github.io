@@ -170,6 +170,7 @@ Bowen Ye, Rang Li, Qibin Yang, Yuanxin Liu, Linli Yao, Hanglong Lv, Zhihui Xie, 
 
 
 ## Awards
+* [Yuncheng Award](https://baike.baidu.com/item/%E4%BA%91%E7%A8%8B%E5%A5%96/69705977) (Top-25 globally), 2026
 * Outstanding Area Chair, EMNLP, 2025 
 * Best Long Paper Award, EMNLP, 2023 
 * National Scholarship, Peking University, 2021
